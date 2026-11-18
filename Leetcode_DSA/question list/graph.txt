@@ -1,0 +1,96 @@
+Graphs : Popular Interview Problems
+
+Minimum Genetic Mutation -(Asked by Twitter) : Explanation ➕ Live Coding
+Most Stones Removed with Same Row or Column | Leetcode 947 | Made Easy | codestorywithMIK
+Nearest Exit from Entrance in Maze -(Samsung) : Explanation ➕ Live Coding
+Find if Path Exists in Graph | Easiest Explanation | Microsoft | Leetcode 1971 | codestorywithMIK
+Keys and Rooms - (GOOGLE) : Explanation ➕ Live Coding 👩🏻‍💻🧑🏻‍💻🤯😱
+Possible Bipartition - (Microsoft, Flipkart, Samsung) : Explanation ➕ Live Coding 🧑🏻‍💻👩🏻‍💻
+Sum of Distances in Tree | Google | Leetcode 834 | codestorywithMIK
+All Paths From Source to Target - (Amazon, Microsoft) : Explanation ➕ Live Coding
+Minimum Time to Collect All Apples in a Tree - (Microsoft) : Explanation ➕ Live Coding
+Number of Nodes in the Sub-Tree With the Same Label : (Better Approach) | Explanation ➕ Live Coding
+Longest Path With Different Adjacent Characters : (Microsoft) | Explanation ➕ Live Coding
+Lexicographically Smallest Equivalent String | Using DFS | Leetcode 1061 | codestorywithMIK
+Number of Good Paths | GOOGLE | DSU | Explanation ➕ Live Coding
+Find Closest Node to Given Two Nodes | BFS | DFS | Leetcode 2359 | codestorywithMIK
+Cheapest Flights Within K Stops | GOOGLE | BFS | Explanation ➕ Live Coding
+Minimum Score of a Path Between Two Cities | Leetcode - 2492 | GOOGLE | codestorywithMIK
+Reorder Routes to Make All Paths Lead to the City Zero | Leetcode - 1466 | META | DFS | Live Coding
+Count Unreachable Pairs of Nodes in an Undirected Graph | Leetcode - 2316 | MICROSOFT | Live Coding
+Longest Cycle in a Graph | Leetcode - 2360 | DFS | Explanation ➕ Live Coding Trash
+Clone Graph | Leetcode - 133 | Google, Facebook, Amazon | DFS+BFS | Explanation ➕ Live Coding🧑🏻‍💻
+Largest Color Value in a Directed Graph | Detailed | Leetcode 1857 | META | codestorywithMIK
+Similar String Groups | Leetcode - 839 | DFS & BFS | AMAZON | Explanation ➕ Live Coding
+Similar String Groups | Leetcode - 839 | DSU | AMAZON | Explanation ➕ Live Coding
+Checking Existence of Edge Length Limited Paths | Leetcode - 1697 | DSU | GOOGLE | Explanation
+Remove Max Number Of Edges To Keep Graph Fully Traversable | Leetcode - 1579 | DSU | GOOGLE | Live
+Minimum Number of Vertices to Reach All Nodes | With INTUITION | GOOGLE | Leetcode-1557 | Live Code
+Evaluate Division | With INTUITION | META, AMAZON | Leetcode-399 | Live Code 🧑🏻‍💻👩🏻‍💻
+Shortest Path in Binary Matrix | BFS | Dijkstra's | Google, Amazon | Leetcode-1091 | Live Code
+Detonate the Maximum Bombs | DFS | BFS | GOOGLE | Leetcode-2101 | Live Code + Explanation 🧑🏻‍💻
+Path with Maximum Probability | Using Dijkstra's | GOOGLE | Leetcode-1514 | Live Code
+Find Eventual Safe States | 2 Approaches | Intuition | Leetcode 802 | MICROSOFT | codestorywithMIK
+Maximal Network Rank | Simple and Straight | 2 Ways | MICROSOFT | Leetcode 1615 | codestorywithMIK
+Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree | Broken in Steps | Leetcode-1489
+Sort Items by Groups Respecting Dependencies | Broken into Simple Steps | Intuition | Leetcode-1203
+Reconstruct Itinerary | Clean | Simple | Intuitive | GOOGLE | Leetcode-332 | Live Code
+Shortest Path Visiting All Nodes | Clean | Simple | Intuitive | BFS | GOOGLE | Leetcode-847 |
+Validate Binary Tree Nodes | Using DSU | Intuitive | META | Leetcode - 1361
+Parallel Courses III | Topological Sorting | Intuition | Dry Run | UBER | Leetcode - 2050
+Design Graph With Shortest Path Calculator | Dijkstra’s | Floyd Warshall | Leetcode-2642
+Bus Routes | Dry Run | Intuition | UBER | Leetcode 815 | codestorywithMIK
+Number of Possible Sets of Closing Branches | Intuition | Leetcode-2959 | Bi-Weekly Contest 119
+Minimum Cost to Convert String I | Weekly Contest 377 | 2 Approaches | Leetcode 2976
+Count the Number of Houses at a Certain Distance I | Why Graph | Leetcode 3015 | Weekly Contest
+Find All People With Secret | 4 Approaches | Google | Leetcode 2092 | codestorywithMIK
+Minimum Cost Walk in Weighted Graph | Thought Process | DSU | Leetcode 3108 | codestorywithMIK
+Find Edges in Shortest Paths | Dijkstra's Algo | Full Intuition | Leetcode 3123 | codestorywithMIK
+Open the Lock | Why BFS | Similar Pattern Problems | META | Leetcode 752 | codestorywithMIK
+Minimum Height Trees | Know Every Detail | Why BFS | GOOGLE | Leetcode 310 | codestorywithMIK
+Freedom Trail | Using Shortest Path in Graph | Modified Dijkstra | Leetcode 514 | codestorywithMIK
+Maximum Total Importance of Roads | Thought Process | Leetcode 2285 | codestorywithMIK
+All Ancestors of a Node in a Directed Acyclic Graph | 3 Approaches | Leetcode 2192 |codestorywithMIK
+Build a Matrix With Conditions | BFS | DFS | Detailed Explanation | Leetcode 2392 | codestorywithMIK
+Find the City With the Smallest Number of Neighbors at a Threshold Distance | 3 Ways | Leetcode 1334
+Second Minimum Time to Reach Destination | 2 Approaches | FULL DRY RUN | Leetcode 2045
+Most Stones Removed with Same Row or Column | Using DSU | DRY RUN | Leetcode 947 | codestorywithMIK
+Modify Graph Edge Weights | Using Dijkstra | Thought Process | Leetcode 2699 | codestorywithMIK
+Find Champion II | Easy Explanation | Leetcode 2924 | codestorywithMIK
+Shortest Distance After Road Addition Queries I | Easy Explanation | Leetcode 3243 |codestorywithMIK
+Minimum Obstacle Removal to Reach Corner I | Using Studied Concept | Leetcode 2290 |codestorywithMIK
+Minimum Time to Visit a Cell In a Grid | Using Studied Concept | Leetcode 2577 | codestorywithMIK
+Minimize the Maximum Edge Weight of Graph | Detailed Intuition | BFS | DFS | Leetcode 3419 | MIK
+Minimum Cost to Make at Least One Valid Path in a Grid | 2 Detailed Approaches | Leetcode 1368 | MIK
+Course Schedule IV | 3 Detailed Approaches | Leetcode 1462 | codestorywithMIK
+Maximum Number of Fish in a Grid | DSU | DFS | BFS | Leetcode 2658 | codestorywithMIK
+Maximum Employees to Be Invited to a Meeting | Super Detailed | Leetcode 2127 | codestorywithMIK
+Redundant Connection | DSU | DFS | BFS | Leetcode 684 | codestorywithMIK
+Divide Nodes Into the Maximum Number of Groups | Super Detailed | Leetcode 2493 | codestorywithMIK
+Making A Large Island | Brute Force | Better | Optimal | Dry Run | Leetcode 827 | codestorywithMIK
+Most Profitable Path in a Tree | BFS | DFS | Detailed | Leetcode 2467 | codestorywithMIK
+Find All Possible Recipes from Given Supplies | Brute Force | Optimal | Leetcode 2115
+Count the Number of Complete Components | Multiple Approaches | Leetcode 2685 | codestorywithMIK
+Number of Ways to Arrive at Destination | Straight Forward Simple | Leetcode 1976 | codestorywithMIK
+Find Minimum Time to Reach Last Room I | Detailed Explanation | Leetcode 3341 | codestorywithMIK
+Find Minimum Time to Reach Last Room II | Using Same Code | Leetcode 3342 | codestorywithMIK
+Maximize the Number of Target Nodes After Connecting Trees I | BFS | DFS | Leetcode 3372 | MIK
+Maximize the Number of Target Nodes After Connecting Trees II | Full Dry Run | Leetcode 3373 | MIK
+Maximum Candies You Can Get from Boxes | 2 Ways | Simple Intuition | Leetcode 1298 |codestorywithMIK
+Minimum Score After Removals on a Tree | Detailed Explanation | Leetcode 2322 | codestorywithMIK
+Swim in Rising Water | Different Ways To Think | Intuitive | Leetcode 778 | codestorywithMIK
+Leetcode 1625 | Lexicographically Smallest String After Applying Operations | Common Pattern | MIK
+Power Grid Maintenance | Simplest Solution | Intuition | Dry Run | Leetcode 3607 | codestorywithMIK
+Power Grid Maintenance | Using DSU | Simplest Explanation | Leetcode 3607 | codestorywithMIK
+Maximum Number of K-Divisible Components | Easiest Explanation | Dry Run | Leetcode 2872 | MIK
+Minimum Cost Path with Edge Reversals | Easiest Explanation | Leetcode 3650 | codestorywithMIK
+Minimum Cost to Convert String II | Simplified Explanation | Intuition | Leetcode 2977 | MIK
+Minimum Operations to Equalize Binary String | Brute Force | Optimal | Intuition | Leetcode 3666
+Maximize Spanning Tree Stability with Upgrades | Detailed | Broken Down | Leetcode 3600 | MIK
+Minimize Hamming Distance After Swap Operations | Detailed | Simple Steps | Leetcode 1722 | MIK
+Detect Cycles in 2D Grid | Multiple Ways to Solve | Simplified Explanation | Leetcode 1559 | MIK
+Check if There is a Valid Path in a Grid | Simplified to Easy | Leetcode 1391 | codestorywithMIK
+Minimum Jumps to Reach End via Prime Teleportation | Simplified | Leetcode 3629 | codestorywithMIK
+Network Recovery Pathways | Detailed Explanation | Simplified | Leetcode 3620 | codestorywithMIK
+Path Existence Queries in a Graph I | Multiple Approaches | Simplified | Leetcode 3532 | MIK
+Remove Methods From Project | Simple Approach | Dry Run | Leetcode 3310 | codestorywithMIK

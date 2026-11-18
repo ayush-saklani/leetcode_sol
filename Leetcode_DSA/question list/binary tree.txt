@@ -1,0 +1,60 @@
+Binary Tree : Popular Interview Problems
+
+Binary Tree Right Side View | BFS | Amazon | Accolite | Flipkart | Live Coding
+Binary Tree Right Side View | DFS | Amazon | Leetcode 199
+Construct Binary Tree From Preorder And Inorder Traversal | Leetcode 105 | codestorywithMIK
+Lowest Common Ancestor of a Binary Tree | Leetcode 236 | Microsoft | Amazon | codestorywithMIK
+Check Completeness of a Binary Tree (BFS) - (Meta, Amazon) : Explanation ➕ Live Coding
+Check Completeness of a Binary Tree (DFS) - (Meta, Amazon) : Explanation ➕ Live Coding
+Delete Nodes And Return Forest Solved | Simple Approach | Google | Leetcode 1110 | codestorywithMIK
+Find Leaves Of Binary Tree | Google Onsite 2022 | Amazon | codestorywithMIK
+Binary Tree Pruning | O(n^2) |  Google | Amazon | Microsoft | Simple Explanation | codestorywithMIK
+Binary Tree Pruning (O(n))- (Google, Amazon, Microsoft) : Explanation + Live Coding 🧑🏻‍💻👩🏻‍💻
+Path Sum II | Bloomberg | LinkedIn | Amazon | Bloomberg | Quora | Leetcode 113
+Path Sum - (Amazon, Microsoft, Accolite, Adobe...) : Explanation + Live Coding 🧑🏻‍💻👩🏻‍💻
+Add One Row to Tree | Made Super Easy | Google | Leetcode 623 | codestorywithMIK
+Count Complete Tree Nodes -(Amazon, Microsoft, Salesforce, Meta) : Explanation ➕ Live Coding
+Leaf-Similar Trees | Simple Recursion | Story | Microsoft | Meta | Leetcode 872
+Maximum Difference Between Node and Ancestor | Brute Force | Optimal | Google | Leetcode 1026
+Maximum Product of Splitted Binary Tree | Simple Intuition | Leetcode 1339 | codestorywithMIK
+Binary Tree Maximum Path Sum - (Google, Meta, Amazon, Flipkart) : Explanation ➕ Live Coding
+Binary Tree Preorder Traversal - (Microsoft, Walmart, Flipkart, Amazon) : Explanation ➕ Live Coding
+Same Tree | DFS | BFS | Google | Leetcode 100
+Find Duplicate Subtrees (Leetcode - 652) - (GOOGLE) : Explanation ➕ Live Coding
+Symmetric Tree (Leetcode - 101) - (Amazon, Microsoft, Mentor (Siemens)) : Explanation ➕ Live Coding
+Sum Root to Leaf Numbers | Leetcode - 129 | Google | Microsoft | Meta | Explanation | Live Coding
+Construct Binary Tree from Inorder and Postorder Traversal | Leetcode 106 | codestorywithMIK
+Longest ZigZag Path in a Binary Tree - | Leetcode-1372 | MICROSOFT | Explanation + Live Code
+Maximum Width of Binary Tree | Leetcode 662 | Flipkart | Amazon | Explanation | Live Code
+Maximum Level Sum of a Binary Tree | Leetcode 1161 | AMAZON | codestorywithMIK
+Minimum Depth of Binary Tree | Leetcode-111 | BFS | DFS | AMAZON | Explanation ➕ Live Coding
+All Nodes Distance K in Binary Tree | Approach-1 | Leetcode-863 | AMAZON | Explanation ➕ Live Coding
+Validate Binary Tree Nodes | Using Binary Tree Properties | BFS | META | Leetcode - 1361
+Find Largest Value in Each Tree Row | DFS | BFS | META | Leetcode - 515
+Count Nodes Equal to Average of Subtree | 2 Approaches | Leetcode 2265 | codestorywithMIK
+Binary Tree Inorder Traversal | Morris Traversal | Leetcode-94
+Amount of Time for Binary Tree to Be Infected | Using BFS | Leetcode 2385
+Amount of Time for Binary Tree to Be Infected | Using DFS | One Pass | Leetcode 2385
+Distribute Coins in Binary Tree | Distribute candies in a binary tree | Leetcode 979 | GFG
+Paths from root with a specified sum | Simple | Story To Code | GfG POTD
+Pseudo-Palindromic Paths in a Binary Tree | 2 Ways | Bit Magic | Leetcode 1457
+Count the nodes at distance K from leaf | 2 Approaches | Simple Dry Run | GFG POTD
+Diameter of Binary Tree | Simple Story | Amazon | Leetcode 543
+Find Bottom Left Tree Value | 3 Approaches | Simple Story | Microsoft | Leetcode 513
+Even Odd Tree | DFS | BFS | Leetcode 1609
+Smallest String Starting From Leaf | DFS | BFS | Google | Leetcode 988 | codestorywithMIK
+Delete Leaves With a Given Value | Simple Story To Code | Leetcode 1325 | codestorywithMIK
+Create Binary Tree From Descriptions | Simplest Approach | Leetcode 2196 | codestorywithMIK
+Step-By-Step Directions From a Binary Tree Node to Another | 2 Approaches | Leetcode 2096
+Number of Good Leaf Nodes Pairs | Using Graph And BFS | Dry Run | Leetcode 1530 | codestorywithMIK
+Number of Good Leaf Nodes Pairs | Simple DFS | Dry Run | Leetcode 1530 | codestorywithMIK
+Linked List in Binary Tree | Easy | Dry Run | Leetcode 1367 | codestorywithMI
+Cousins in Binary Tree II | 2 Detailed Approaches | Dry Run | Leetcode 2641 |codestorywithMIK
+Flip Equivalent Binary Trees | Simple Recursion | Dry Run | Leetcode 951 | codestorywithMIK
+Height of Binary Tree After Subtree Removal Queries |Thought Process|Leetcode 2458| codestorywithMIK
+Reverse Odd Levels of Binary Tree | Detailed | DFS | BFS | Leetcode 2415 | codestorywithMIK
+Minimum Number of Operations to Sort a Binary Tree by Level | Leetcode 2471 | codestorywithMIK
+Find Elements in a Contaminated Binary Tree | BFS | DFS | Leetcode 1261 | codestorywithMIK
+Recover a Tree From Preorder Traversal | Easy DFS Simulation | Leetcode 1028 | codestorywithMIK
+Construct Binary Tree from Preorder and Postorder Traversal | Leetcode 889 | codestorywithMIK
+Lowest Common Ancestor of Deepest Leaves | Smallest Subtree with all the Deepest Nodes | 1123 | 865
