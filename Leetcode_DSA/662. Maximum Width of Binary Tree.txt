@@ -1,0 +1,42 @@
+class Solution {
+public:
+    int widthOfBinaryTree(TreeNode* root) {
+        if (!root) return 0;
+
+        int res = 0;
+        queue<pair<TreeNode*, long>> q;
+        q.push({root, 0});
+
+        while (!q.empty()) {
+            int size = q.size();
+            int offset = q.front().second;  // offset is the position of the first actual node at the current level.
+            int first = 0, last = 0;
+
+            for (int i = 0; i < size; i++) {
+                TreeNode* front = q.front().first;
+                long pos = q.front().second;
+                q.pop();
+
+                pos -= offset;  
+                // here we are making the index of first node present, 0. and skipping the null nodes
+                // kyuki null wale ke children nahi hai and we just need the absolute width of any level 
+                // so we are sending the new position down as they will be grow same way going down but out memory overload will be lesser   
+
+                if (i == 0) first = pos;
+                if (i == size - 1) last = pos;
+
+                if (front->left)  q.push({front->left, 2 * pos});
+                if (front->right)  q.push({front->right, 2 * pos + 1});
+            }
+            res = max(res,(last - first + 1));
+        }
+        return res;
+    }
+};
+// this is how the index are propogated downward 
+// and null are skipped (shown here just for representation)
+//        1 (0) 
+//       /     \ 
+//     3(0)    2(1)
+//    /   \    /   \ 
+//  5(0) 3(1) N(2) 9(3)
